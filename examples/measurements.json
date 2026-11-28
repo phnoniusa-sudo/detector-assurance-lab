@@ -1,0 +1,11 @@
+{
+  "candidate.precision_at_budget": 0.2,
+  "candidate.recall_at_budget": 0.34,
+  "candidate.pr_auc": 0.13,
+  "candidate.ece": 0.013,
+  "delta.recall_at_budget": 0.017,
+  "delta.pr_auc": -0.001,
+  "delta.pos_score_mean": -0.021,
+  "delta.ece": 0.008,
+  "delta.train_label_rate": -0.0078
+}
